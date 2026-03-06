@@ -10,6 +10,9 @@
         body { background-color: #f8fafc; color: #1e293b; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
         .hero-gradient { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); }
         .card-shadow { box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1); }
+        .email-box { background: #ffffff; border: 2px solid #e2e8f0; transition: all 0.3s ease; }
+        .email-box:hover { border-color: #3b82f6; }
+        .hardware-accent { border-left: 4px solid #3b82f6; }
     </style>
 </head>
 <body>
@@ -42,8 +45,8 @@
             <div class="bg-white p-8 rounded-2xl card-shadow border-t-4 border-blue-600">
                 <div class="text-blue-600 text-3xl mb-4"><i class="fas fa-search-plus"></i></div>
                 <h3 class="text-2xl font-bold mb-3">Ricerca Automatica Banche Dati</h3>
-                <p class="text-gray-600 leading-relaxed">
-                    Senza uscire dalla chat, l'AI accede a <strong>DeJure, Pluris o Italgiure</strong> con le tue credenziali, scarica le sentenze pertinenti e te le riassume, risparmiandoti ore di navigazione manuale.
+                <p class="text-gray-400 leading-relaxed">
+                    Senza uscire dalla chat, l'AI accede a <strong>DeJure, Pluris o Italgiure</strong> con le tue credenziali, scarica le sentenze e te le riassume senza farti perdere tempo sui portali.
                 </p>
             </div>
 
@@ -51,7 +54,7 @@
                 <div class="text-blue-600 text-3xl mb-4"><i class="fas fa-gavel"></i></div>
                 <h3 class="text-2xl font-bold mb-3">Simulatore di Controparte</h3>
                 <p class="text-gray-600 leading-relaxed">
-                    Sottoponi una tua bozza alla "Black Box". L'AI simulerà la risposta dell'avvocato avversario o i dubbi del Giudice, evidenziando i punti deboli della tua strategia difensiva.
+                    Sottoponi una tua bozza alla "Black Box". L'AI simulerà la risposta dell'avvocato avversario, evidenziando i punti deboli della tua strategia difensiva.
                 </p>
             </div>
 
@@ -59,38 +62,85 @@
                 <div class="text-blue-600 text-3xl mb-4"><i class="fas fa-pen-fancy"></i></div>
                 <h3 class="text-2xl font-bold mb-3">Redazione Atti Assistita</h3>
                 <p class="text-gray-600 leading-relaxed">
-                    Chiedi di scrivere una prima bozza di comparsa o ricorso basandosi sui tuoi stili precedenti. L'AI usa le tue clausole e la tua giurisprudenza interna per creare testi pronti all'uso.
+                    Chiedi di scrivere una prima bozza di comparsa o ricorso. L'AI usa le tue clausole e la tua giurisprudenza interna per creare testi pronti all'uso.
                 </p>
             </div>
         </div>
 
         <section class="mt-20 bg-blue-50 p-10 rounded-3xl border border-blue-100">
-            <h2 class="text-3xl font-bold text-center mb-8 text-blue-900">Perché non è come ChatGPT?</h2>
+            <h2 class="text-3xl font-bold text-center mb-8 text-blue-900 font-serif">Perché non è come ChatGPT?</h2>
             <div class="grid md:grid-cols-3 gap-6 text-center">
                 <div>
                     <div class="text-4xl mb-2">🚫 ☁️</div>
                     <h4 class="font-bold">Zero Cloud</h4>
-                    <p class="text-sm text-gray-600">I dati non escono mai dallo studio. Nessun server esterno.</p>
+                    <p class="text-sm text-gray-600 font-medium">I dati non escono mai dallo studio. Nessun server esterno.</p>
                 </div>
                 <div>
                     <div class="text-4xl mb-2">💰 ❌</div>
                     <h4 class="font-bold">Zero Abbonamenti</h4>
-                    <p class="text-sm text-gray-600">Costo una tantum per hardware e software. È tua per sempre.</p>
+                    <p class="text-sm text-gray-600 font-medium">Costo una tantum per hardware e software. È tua per sempre.</p>
                 </div>
                 <div>
                     <div class="text-4xl mb-2">⚡ 📦</div>
-                    <h4 class="font-bold">Hardware Fisico</h4>
-                    <p class="text-sm text-gray-600">Una scatola compatta e silenziosa con potenza di calcolo dedicata.</p>
+                    <h4 class="font-bold">Proprietà Fisica</h4>
+                    <p class="text-sm text-gray-600 font-medium">Una scatola reale con potenza di calcolo dedicata interamente a te.</p>
                 </div>
             </div>
         </section>
 
-        <section class="mt-20 text-center">
-            <h2 class="text-3xl font-bold mb-6 text-blue-900 font-serif">Vuoi vedere come funziona nel tuo Studio?</h2>
-            <p class="text-xl text-gray-600 mb-10">Le unità disponibili per il trimestre corrente sono limitate.</p>
-            <a href="mailto:aikeelient@gmail.com?subject=Richiesta%20Demo%20IurisNode" class="bg-blue-700 text-white px-10 py-5 rounded-xl font-bold text-xl hover:bg-blue-800 transition-all transform hover:scale-105 inline-block">
-                PRENOTA UNA PROVA GRATUITA
-            </a>
+        <section class="mt-20 bg-zinc-900 text-white p-12 rounded-[3rem] shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 p-10 opacity-10">
+                <i class="fas fa-microchip text-[12rem]"></i>
+            </div>
+            
+            <div class="relative z-10">
+                <h2 class="text-3xl font-bold mb-8 text-blue-400 font-serif">L'Infrastruttura: Potenza pura sulla Tua Scrivania</h2>
+                <p class="text-xl text-zinc-400 mb-10 max-w-3xl">
+                    IurisNode non è un "sito", ma un sistema hardware di grado militare che occupa lo spazio di un libro, progettato per essere elegante e totalmente silenzioso.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div class="hardware-accent bg-zinc-800/50 p-6 rounded-r-xl">
+                        <h4 class="text-blue-400 font-bold uppercase tracking-widest text-sm mb-2">Il Cervello: Black Box Engine</h4>
+                        <p class="text-zinc-300">
+                            Un'unità **Apple Silicon M4 Pro** ultra-veloce gestisce l'Intelligenza Artificiale. Elabora migliaia di pagine al secondo senza mai rallentare il tuo PC di lavoro.
+                        </p>
+                    </div>
+                    <div class="hardware-accent bg-zinc-800/50 p-6 rounded-r-xl">
+                        <h4 class="text-blue-400 font-bold uppercase tracking-widest text-sm mb-2">La Memoria: NAS Professionale</h4>
+                        <p class="text-zinc-300">
+                            Fino a **4TB di storage criptato** per contenere l'intera storia del tuo Studio (oltre 2 milioni di documenti). Un archivio blindato e sempre disponibile.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mt-10 flex items-center gap-4 text-zinc-400 italic">
+                    <i class="fas fa-desktop text-2xl"></i>
+                    <span>Design compatto: si posiziona elegantemente accanto al tuo monitor o sulla scrivania principale.</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-20 text-center bg-white p-12 rounded-[3rem] shadow-2xl border border-gray-100">
+            <h2 class="text-3xl font-bold mb-4 text-blue-900 font-serif">Richiedi la brochure tecnica</h2>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                Per ricevere le specifiche complete o richiedere una prova pratica nel Suo Studio, ci invii una mail:
+            </p>
+            
+            <div class="email-box p-8 rounded-2xl inline-block shadow-sm">
+                <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+                    <span id="emailAddr" class="text-2xl md:text-4xl font-mono font-bold text-blue-900 tracking-tight bg-gray-50 px-4 py-2 rounded-lg">
+                        aikeelient@gmail.com
+                    </span>
+                    <button onclick="copyEmail()" class="bg-blue-600 text-white px-6 py-3 rounded-xl hover:bg-blue-700 transition flex items-center gap-2 shadow-lg">
+                        <i class="fas fa-copy"></i> COPIA INDIRIZZO
+                    </button>
+                </div>
+            </div>
+
+            <div id="copyFeedback" class="text-green-600 font-bold mt-6 opacity-0 transition-opacity">
+                <i class="fas fa-check-circle"></i> Indirizzo copiato correttamente! Ora può incollarlo nella Sua mail.
+            </div>
         </section>
 
     </main>
@@ -99,6 +149,22 @@
         &copy; 2026 IurisNode Technologies | Privacy By Design
     </footer>
 
+    <script>
+        function copyEmail() {
+            const email = "aikeelient@gmail.com";
+            const el = document.createElement('textarea');
+            el.value = email;
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy');
+            document.body.removeChild(el);
+            
+            const feedback = document.getElementById('copyFeedback');
+            feedback.style.opacity = '1';
+            setTimeout(() => {
+                feedback.style.opacity = '0';
+            }, 3000);
+        }
+    </script>
 </body>
-
 </html>
